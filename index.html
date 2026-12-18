@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Kalinga Enterprises</title>
+<meta name="claude:search" content="Company website for New Kalinga Enterprises, a civil and water resources engineering and livestock and integrated agriculture consultancy. Visitors browse services, software, projects and the team through dropdown menus, and send an enquiry. Deep river-blue and leaf-green pages with an illustrated river valley, farmland and survey scene. Also a corporate site, consultancy portfolio or company profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08202c);--ink:light-dark(#0f2530,#e8f1f4);--soft:light-dark(#4a5f68,#a9bfc7);
+--deep:#0b4a63;--deep2:#07364a;--leaf:light-dark(#2f8a3e,#5cc06c);--sun:#f2b632;
+--zone:light-dark(#eef6f8,#0d2c3a);--line:light-dark(#d5e3e8,#1d4456);--card:light-dark(#ffffff,#0c2734)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--deep2);color:#fff;box-shadow:0 2px 12px #0003}
+.bar{display:flex;align-items:center;gap:16px;max-width:1240px;margin:auto;padding:8px max(2vw,16px);min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.brand b{font:800 20px/1 Archivo,sans-serif;display:block}
+.brand small{font-size:13px;color:#bfe0ea}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav li{position:relative}
+nav .top{background:none;border:0;color:#fff;padding:12px 12px;min-height:44px;cursor:pointer;border-radius:6px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+nav .top:hover,nav li.open>.top{background:#ffffff1f}
+nav .menu{display:none;position:absolute;left:0;top:100%;min-width:250px;background:var(--card);color:var(--ink);border-radius:10px;box-shadow:0 12px 32px #0004;padding:6px;margin-top:4px}
+nav li.open .menu{display:block}
+nav .menu a{display:block;padding:10px 12px;border-radius:6px;text-decoration:none;min-height:44px}
+nav .menu a:hover{background:var(--zone)}
+.burger{display:none;background:none;border:2px solid #ffffff55;color:#fff;border-radius:8px;min-height:44px;padding:0 14px;font-weight:600}
+@media(max-width:980px){
+ .burger{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--deep2);padding:8px 16px 16px;max-height:80vh;overflow:auto}
+ header.show nav{display:block}
+ nav ul{flex-direction:column}
+ nav .menu{position:static;box-shadow:none;background:#ffffff12;color:#fff;margin:0 0 6px}
+ nav .menu a:hover{background:#ffffff1f}
+}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:center}
+.hero p{color:#d5ebf2;font-size:17px}
+.tag{display:inline-block;color:var(--sun);font-weight:600;margin-bottom:14px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:0;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--sun);color:#1b1a10}
+.btn.sec{background:#ffffff1a;color:#fff;border:1px solid #ffffff55}
+.btn.dk{background:var(--deep);color:#fff}
+.hero svg{width:100%;height:auto;display:block;border-radius:16px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:var(--deep2);color:#fff}
+.stats div{padding:20px max(2vw,16px);border-left:1px solid #ffffff22}
+.stats b{display:block;font:800 clamp(26px,3vw,36px)/1 Archivo,sans-serif;color:var(--sun)}
+.stats span{font-size:14px;color:#cfe3ea}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* verticals */
+.verts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.vert{border-radius:16px;padding:28px;color:#fff;display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.vert.w{background:linear-gradient(135deg,#0d5f80,#0b4a63)}
+.vert.a{background:linear-gradient(135deg,#2f8a3e,#226b30)}
+.vert p{color:#ffffffdd}
+.vert span{margin-top:auto;font-weight:600;color:var(--sun)}
+@media(max-width:720px){.verts{grid-template-columns:minmax(0,1fr)}}
+
+/* pages */
+.page{display:none}.page.on{display:block}
+.ph{background:var(--deep);color:#fff}
+.ph p{color:#d5ebf2;font-size:17px}
+.ph.ag{background:#226b30}
+.crumb{font-size:14px;color:#bfe0ea;margin-bottom:8px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;align-items:center}
+.tools input{min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px;flex:1 1 240px}
+.chip{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.svc .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--zone);color:var(--deep)}
+:root[data-theme=dark] .svc .ic{color:#7cc7e0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .ic{color:#7cc7e0}}
+.svc.ag .ic{color:var(--leaf)}
+.svc h3{margin:6px 0 0;font-size:17px}
+.svc p{font-size:15px;color:var(--soft);margin:0}
+.svc .cat{font-size:13px;color:var(--soft)}
+.svc a{margin-top:auto;padding-top:8px;font-weight:600;color:var(--leaf);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.empty{padding:24px;color:var(--soft)}
+
+/* software */
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.sw div{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills span{background:var(--zone);border-radius:999px;padding:4px 12px;font-size:14px}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start}
+.av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:700 19px Archivo,sans-serif;color:#fff;background:var(--deep)}
+.person.new .av{background:var(--leaf)}
+.person h3{margin:0;font-size:18px}
+.person .role{color:var(--leaf);font-weight:600;font-size:15px;margin:2px 0 8px}
+.person p{font-size:15px;color:var(--soft);margin:0}
+.grp{margin:28px 0 12px;font-size:22px}
+
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pj{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.pj svg{display:block;width:100%;height:auto}
+.pj div{padding:18px}
+.pj .meta{font-size:14px;color:var(--leaf);font-weight:600}
+.pj p{font-size:15px;color:var(--soft)}
+@media(max-width:720px){.proj{grid-template-columns:minmax(0,1fr)}}
+
+/* about / lifecare */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--zone);border-radius:16px;padding:24px}
+.panel h3{margin-bottom:6px}
+
+/* contact */
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+form input,form select,form textarea{min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
+#out{display:none;background:var(--zone);border-radius:12px;padding:16px}
+#out.on{display:block}
+#out pre{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;margin:0 0 10px}
+.office{border-left:4px solid var(--leaf);padding-left:14px;margin-bottom:16px}
+
+footer{background:var(--deep2);color:#cfe3ea}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer a{color:#fff}
+footer h3{color:#fff;font-size:16px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.copy{display:block!important;border-top:1px solid #ffffff22;margin-top:24px;padding-top:16px;font-size:14px}
+@media(max-width:720px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:13px;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){.wave{animation:drift 9s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(-30px)}}}
+</style>
+</head>
+<body>
+<header id="hdr">
+ <div class="bar">
+  <a class="brand" href="#home" aria-label="New Kalinga Enterprises home">
+   <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fff"/><path d="M7 33c6-4 11 4 17 0s11 4 17 0v6H7z" fill="#1d8fc0"/><path d="M36 5c6 1 8 7 5 12-4-1-7-6-5-12z" fill="#3aa14b"/><text x="7" y="30" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#0b4a63">NKE</text></svg>
+   <span><b>New Kalinga Enterprises</b><small>Engineering • Agriculture • Smart Solutions</small></span>
+  </a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+   <ul>
+    <li><a class="top" href="#home">Home</a></li>
+    <li><button class="top" aria-expanded="false">Company ▾</button>
+     <div class="menu"><a href="#about">About us</a><a href="#team">Leadership &amp; design team</a><a href="#lifecare">LifeCare Drug House</a></div></li>
+    <li><button class="top" aria-expanded="false">Engineering ▾</button>
+     <div class="menu"><a href="#engineering">All engineering services</a><a href="#engineering" data-f="Water resources">Water resources &amp; flood</a><a href="#engineering" data-f="Drainage &amp; utilities">Drainage &amp; wet utilities</a><a href="#engineering" data-f="Infrastructure &amp; buildings">Infrastructure &amp; buildings</a><a href="#engineering" data-f="Survey, GIS &amp; climate">Survey, GIS &amp; climate</a><a href="#engineering" data-f="Reports &amp; delivery">Reports, BOQ &amp; delivery</a><a href="#software">Software we use</a></div></li>
+    <li><button class="top" aria-expanded="false">Agriculture ▾</button>
+     <div class="menu"><a href="#agriculture">All agriculture services</a><a href="#agriculture" data-f="Livestock">Livestock farming</a><a href="#agriculture" data-f="Fisheries">Fisheries &amp; aquaculture</a><a href="#agriculture" data-f="Integrated farming">Integrated &amp; sustainable farming</a></div></li>
+    <li><a class="top" href="#projects">Projects</a></li>
+    <li><a class="top" href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="page" id="p-home">
+ <div class="hero band">
+  <div class="wrap">
+   <div>
+    <span class="tag">Dhenkanal, Odisha</span>
+    <h1>Engineering water, land and livestock for a resilient future</h1>
+    <p>New Kalinga Enterprises is a consultancy with two verticals: civil and water resources engineering, and livestock and integrated agriculture. We take projects from concept and modelling through detailed design, BOQ and construction support.</p>
+    <div class="cta"><a class="btn pri" href="#contact">Send an enquiry</a><a class="btn sec" href="#engineering">Explore services</a></div>
+   </div>
+   <svg viewBox="0 0 640 420" role="img" aria-label="Illustration of a river valley with a dam, flood gauge, survey instrument, farmland and a dairy shed">
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc7e0"/><stop offset="1" stop-color="#d9f0f5"/></linearGradient>
+     <linearGradient id="riv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d8fc0"/><stop offset="1" stop-color="#2aa6d6"/></linearGradient>
+    </defs>
+    <rect width="640" height="420" fill="url(#sky)"/>
+    <circle cx="520" cy="80" r="36" fill="#f2b632"/>
+    <path d="M0 200 Q120 120 240 180 T480 150 T640 170 V420 H0z" fill="#a7d3b4"/>
+    <path d="M0 240 Q160 190 300 230 T640 215 V420 H0z" fill="#6fb27b"/>
+    <!-- dam -->
+    <path d="M60 196 L170 196 L182 262 L48 262z" fill="#d8dcd6"/><path d="M60 196 L170 196 L174 210 L56 210z" fill="#f2f4f0"/>
+    <rect x="80" y="216" width="14" height="40" fill="#9aa39b"/><rect x="108" y="216" width="14" height="40" fill="#9aa39b"/><rect x="136" y="216" width="14" height="40" fill="#9aa39b"/>
+    <text x="72" y="190" font-size="13" font-family="Inter,sans-serif" fill="#07364a">Reservoir &amp; dam</text>
+    <!-- river -->
+    <path d="M100 262 C160 300 260 280 330 320 S520 380 640 360 V420 H0 V300 C40 290 70 270 100 262z" fill="url(#riv)"/>
+    <path class="wave" d="M60 330 q20-8 40 0 t40 0 M260 350 q20-8 40 0 t40 0 M450 385 q20-8 40 0 t40 0" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+    <!-- gauge -->
+    <rect x="300" y="268" width="8" height="80" fill="#fff"/><g fill="#e2513b"><rect x="300" y="276" width="8" height="5"/><rect x="300" y="292" width="8" height="5"/><rect x="300" y="308" width="8" height="5"/></g>
+    <text x="314" y="282" font-size="13" font-family="Inter,sans-serif" fill="#07364a">Flood gauge</text>
+    <!-- fields -->
+    <path d="M380 236 L640 222 V300 L430 300z" fill="#4e9a3e"/>
+    <path d="M400 252 L640 242 M415 266 L640 258 M425 282 L640 276" stroke="#8cc56c" stroke-width="4"/>
+    <!-- shed -->
+    <path d="M470 178 L530 150 L590 178z" fill="#b8452f"/><rect x="478" y="178" width="104" height="52" fill="#f4ead8"/><rect x="520" y="196" width="22" height="34" fill="#7a4a2c"/>
+    <text x="482" y="146" font-size="13" font-family="Inter,sans-serif" fill="#07364a">Dairy &amp; livestock</text>
+    <!-- cow -->
+    <g transform="translate(400 200)"><ellipse cx="20" cy="14" rx="22" ry="11" fill="#fff"/><circle cx="10" cy="10" r="5" fill="#222"/><circle cx="26" cy="16" r="4" fill="#222"/><circle cx="44" cy="8" r="7" fill="#fff"/><rect x="4" y="22" width="4" height="12" fill="#fff"/><rect x="32" y="22" width="4" height="12" fill="#fff"/></g>
+    <!-- tripod -->
+    <g transform="translate(230 210)"><path d="M14 18 L0 64 M14 18 L28 64 M14 18 L14 64" stroke="#2b2b2b" stroke-width="3"/><rect x="4" y="4" width="20" height="14" rx="3" fill="#f2b632"/><rect x="22" y="8" width="10" height="6" fill="#2b2b2b"/></g>
+    <text x="196" y="292" font-size="13" font-family="Inter,sans-serif" fill="#07364a">DGPS survey</text>
+   </svg>
+  </div>
+ </div>
+ <div class="stats">
+  <div><b id="n-eng">0</b><span>Engineering services</span></div>
+  <div><b id="n-ag">0</b><span>Agriculture services</span></div>
+  <div><b id="n-sw">0</b><span>Design &amp; modelling tools</span></div>
+  <div><b>22+ yrs</b><span>Technical head's experience</span></div>
+ </div>
+ <div class="band"><div class="wrap">
+  <h2>Two verticals, one team</h2>
+  <div class="verts">
+   <a class="vert w" href="#engineering"><h3>Civil &amp; Water Resources Engineering Consultancy</h3><p>Flood modelling and forecasting, drainage and wet utilities, transportation, geotechnical and structural design, surveying, GIS and climate resilience.</p><span>See engineering services →</span></a>
+   <a class="vert a" href="#agriculture"><h3>Livestock &amp; Integrated Agriculture Consultancy</h3><p>Planning and advisory for dairy, goatery, piggery, poultry, fisheries, biofloc and integrated, low-carbon farm systems.</p><span>See agriculture services →</span></a>
+  </div>
+ </div></div>
+ <div class="band" style="background:var(--zone)"><div class="wrap two">
+  <div><h2>From concept to construction support</h2><p>Each assignment follows one path: we study the site, model it with industry software, design and draw it, then cost it and support it on the ground.</p><a class="btn dk" href="#projects">View project experience</a></div>
+  <div class="steps" id="steps"></div>
+ </div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about">
+ <div class="ph band"><div class="wrap"><div class="crumb">Company</div><h1>About New Kalinga Enterprises</h1><p>A Dhenkanal-based consultancy serving the civil engineering, water infrastructure and agriculture sectors.</p></div></div>
+ <div class="band"><div class="wrap two">
+  <div>
+   <p>New Kalinga Enterprises was founded by <b>Kailash Chandra Pradhan</b>. The company provides engineering consultancy for civil, water resources, drainage and wet utility projects, along with consultancy and advisory services for livestock and integrated agriculture.</p>
+   <p>Our design team works with industry-standard hydraulic, hydrological, GIS, structural and civil design software. We deliver studies, DPR/DDR reports, detailed designs, drawings, cost estimates and BOQs, and we support projects through construction.</p>
+   <a class="btn dk" href="#team">Meet the team</a>
+  </div>
+  <div class="panel">
+   <h3>Head Office</h3><p>Gudianali, Dhenkanal, Odisha 759001</p>
+   <h3>Operations Office</h3><p>Shree Maa Complex, Dakhinkali Road, Dhenkanal, Odisha 759001</p>
+   <h3>Associated venture</h3><p style="margin:0"><a href="#lifecare">LifeCare Drug House</a>, a retail pharmacy</p>
+  </div>
+ </div></div>
+</section>
+
+<!-- TEAM -->
+<section class="page" id="p-team">
+ <div class="ph band"><div class="wrap"><div class="crumb">Company</div><h1>Leadership &amp; design team</h1><p>The people who lead New Kalinga Enterprises and deliver its engineering and agriculture work.</p></div></div>
+ <div class="band"><div class="wrap">
+  <h2 class="grp">Leadership</h2><div class="team" id="lead"></div>
+  <h2 class="grp">Civil &amp; Water Resources Design Team</h2><div class="team" id="design"></div>
+ </div></div>
+</section>
+
+<!-- ENGINEERING / AGRICULTURE -->
+<section class="page" id="p-engineering">
+ <div class="ph band"><div class="wrap"><div class="crumb">Vertical 1</div><h1>Civil &amp; Water Resources Engineering Consultancy</h1><p>Studies, modelling, design and delivery support for water, drainage, infrastructure and buildings.</p></div></div>
+ <div class="band"><div class="wrap">
+  <div class="tools"><input id="q-eng" type="search" placeholder="Search engineering services" aria-label="Search engineering services"><div id="f-eng" class="tools" style="margin:0"></div></div>
+  <div class="grid" id="g-eng"></div>
+ </div></div>
+</section>
+<section class="page" id="p-agriculture">
+ <div class="ph ag band"><div class="wrap"><div class="crumb">Vertical 2</div><h1>Livestock &amp; Integrated Agriculture Consultancy</h1><p>Planning and advisory for productive, sustainable livestock and farm enterprises.</p></div></div>
+ <div class="band"><div class="wrap">
+  <div class="tools"><input id="q-ag" type="search" placeholder="Search agriculture services" aria-label="Search agriculture services"><div id="f-ag" class="tools" style="margin:0"></div></div>
+  <div class="grid" id="g-ag"></div>
+ </div></div>
+</section>
+
+<!-- SOFTWARE -->
+<section class="page" id="p-software">
+ <div class="ph band"><div class="wrap"><div class="crumb">Engineering</div><h1>Software we use</h1><p>Industry-standard tools for hydraulic, hydrological, GIS, geotechnical, structural and civil design work.</p></div></div>
+ <div class="band"><div class="wrap"><div class="sw" id="sw"></div></div></div>
+</section>
+
+<!-- PROJECTS -->
+<section class="page" id="p-projects">
+ <div class="ph band"><div class="wrap"><div class="crumb">Projects</div><h1>Project experience</h1><p>Irrigation, solar and water infrastructure projects delivered by members of our team.</p></div></div>
+ <div class="band"><div class="wrap">
+  <div class="tools" id="f-pj"></div>
+  <div class="proj" id="pj"></div>
+  <p class="note">Projects are presented as the professional experience of our team members.</p>
+ </div></div>
+</section>
+
+<!-- LIFECARE -->
+<section class="page" id="p-lifecare">
+ <div class="ph band"><div class="wrap"><div class="crumb">Associated venture</div><h1>LifeCare Drug House</h1><p>An associated venture of our founder, Kailash Chandra Pradhan.</p></div></div>
+ <div class="band"><div class="wrap two">
+  <svg viewBox="0 0 480 300" role="img" aria-label="Illustration of a pharmacy counter with medicine shelves">
+   <rect width="480" height="300" rx="16" fill="#e8f5ee"/>
+   <rect x="30" y="30" width="420" height="150" rx="8" fill="#fff"/>
+   <g fill="#cfe7da"><rect x="44" y="70" width="392" height="6"/><rect x="44" y="120" width="392" height="6"/><rect x="44" y="170" width="392" height="6"/></g>
+   <g><rect x="56" y="44" width="22" height="26" rx="3" fill="#1d8fc0"/><rect x="84" y="50" width="16" height="20" rx="3" fill="#f2b632"/><rect x="106" y="40" width="26" height="30" rx="3" fill="#3aa14b"/><rect x="140" y="48" width="20" height="22" rx="3" fill="#e2513b"/><rect x="300" y="46" width="24" height="24" rx="3" fill="#1d8fc0"/><rect x="330" y="42" width="18" height="28" rx="3" fill="#3aa14b"/><rect x="356" y="50" width="26" height="20" rx="3" fill="#f2b632"/><rect x="60" y="96" width="30" height="24" rx="3" fill="#3aa14b"/><rect x="98" y="100" width="20" height="20" rx="3" fill="#1d8fc0"/><rect x="320" y="94" width="24" height="26" rx="3" fill="#e2513b"/><rect x="350" y="98" width="30" height="22" rx="3" fill="#1d8fc0"/><rect x="390" y="100" width="20" height="20" rx="3" fill="#3aa14b"/><rect x="70" y="144" width="24" height="26" rx="3" fill="#f2b632"/><rect x="340" y="146" width="28" height="24" rx="3" fill="#3aa14b"/></g>
+   <rect x="200" y="58" width="80" height="80" rx="12" fill="#2f8a3e"/><path d="M230 72h20v22h22v20h-22v22h-20v-22h-22v-20h22z" fill="#fff"/>
+   <rect x="20" y="200" width="440" height="80" rx="8" fill="#226b30"/><rect x="20" y="200" width="440" height="12" fill="#2f8a3e"/>
+   <text x="240" y="252" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="26" fill="#fff">LifeCare Drug House</text>
+  </svg>
+  <div>
+   <p>LifeCare Drug House is a retail pharmacy serving the local community in Dhenkanal.</p>
+   <div class="person new" style="margin-top:16px"><div class="av">MB</div><div><h3>Madhusmita Behera</h3><div class="role">Pharma &amp; Nursing Manager</div></div></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact">
+ <div class="ph band"><div class="wrap"><div class="crumb">Contact</div><h1>Send us an enquiry</h1><p>Tell us about your project. We usually respond on phone or WhatsApp.</p></div></div>
+ <div class="band"><div class="wrap two">
+  <form id="enq">
+   <div class="row2"><label>Name<input id="e-name" required autocomplete="name"></label><label>Phone<input id="e-phone" type="tel" required autocomplete="tel"></label></div>
+   <label>Email<input id="e-mail" type="email" autocomplete="email"></label>
+   <label>Service<select id="e-svc"></select></label>
+   <label>Project details<textarea id="e-msg" rows="5"></textarea></label>
+   <button class="btn dk" type="submit">Prepare enquiry</button>
+   <div id="out" aria-live="polite"><pre id="out-t"></pre><div class="cta"><a class="btn pri" id="wa" href="#">Send on WhatsApp</a><button class="btn sec" type="button" id="cp" style="color:var(--ink);border-color:var(--line)">Copy text</button></div></div>
+  </form>
+  <div>
+   <div class="office"><h3>Phone &amp; WhatsApp</h3><p><a href="tel:+918152970413">+91 81529 70413</a><br><a href="tel:+917008976585">+91 70089 76585</a></p></div>
+   <div class="office"><h3>Email</h3><p><a href="mailto:newkalingaenterprises@gmail.com">newkalingaenterprises@gmail.com</a></p></div>
+   <div class="office"><h3>Head Office</h3><p>Gudianali, Dhenkanal, Odisha 759001</p></div>
+   <div class="office"><h3>Operations Office</h3><p>Shree Maa Complex, Dakhinkali Road, Dhenkanal, Odisha 759001<br><a href="https://www.google.com/maps/search/?api=1&query=Shree+Maa+Complex+Dakhinkali+Road+Dhenkanal+759001">Get directions</a></p></div>
+  </div>
+ </div></div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div><h3>New Kalinga Enterprises</h3><p>Engineering • Agriculture • Smart Solutions</p><p>Gudianali, Dhenkanal, Odisha 759001</p></div>
+  <div><h3>Verticals</h3><ul><li><a href="#engineering">Civil &amp; Water Resources Engineering</a></li><li><a href="#agriculture">Livestock &amp; Integrated Agriculture</a></li><li><a href="#projects">Projects</a></li></ul></div>
+  <div><h3>Company</h3><ul><li><a href="#about">About us</a></li><li><a href="#team">Team</a></li><li><a href="#lifecare">LifeCare Drug House</a></li><li><a href="#contact">Contact</a></li></ul></div>
+ </div>
+ <div class="wrap copy">© <span id="yr"></span> New Kalinga Enterprises, Dhenkanal</div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const I={ // simple line icons
+ water:'<path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/>',
+ wave:'<path d="M2 9c3-3 5 3 8 0s5 3 8 0 4-1 4-1M2 15c3-3 5 3 8 0s5 3 8 0 4-1 4-1"/>',
+ pipe:'<path d="M3 8h10a4 4 0 0 1 4 4v9M3 13h7a2 2 0 0 1 2 2v6"/>',
+ road:'<path d="M8 3 4 21M16 3l4 18M12 5v3M12 11v3M12 17v3"/>',
+ bldg:'<path d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M8 10h2M14 10h2"/>',
+ survey:'<path d="M12 7 6 21M12 7l6 14M12 7v14M8 3h8v4H8z"/>',
+ map:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',
+ doc:'<path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/>',
+ leaf:'<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 19l8-8"/>',
+ cow:'<path d="M5 9h14v7a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3zM5 9 3 6M19 9l2-3M9 13h.01M15 13h.01"/>',
+ fish:'<path d="M3 12c4-5 10-5 14 0-4 5-10 5-14 0zM17 12l4-3v6zM8 11h.01"/>',
+ cog:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/>'
+};
+const ico=k=>`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
+
+const ENG=[
+ ['Water resources','Overland flow & flood modelling','1D/2D hydraulic modelling of rivers, floodplains and catchments for flood extents, depths and hazard.','wave'],
+ ['Water resources','Flood forecasting & early warning systems','Forecasting models and EWS design linking rainfall, river levels and warnings to communities.','water'],
+ ['Water resources','Web-based forecasting platforms','Web platforms for early warning, flood forecasting and drought forecasting with live dashboards.','map'],
+ ['Water resources','Drought forecasting & assessment','Drought indices, water availability studies and forecasting support for planning.','sun'],
+ ['Water resources','River morphology studies','Channel change, bank erosion and river training assessments.','wave'],
+ ['Water resources','Sedimentation studies','Sediment transport, reservoir sedimentation and scour assessments.','water'],
+ ['Water resources','Dam break analysis (DAMBRK)','Breach modelling, inundation mapping and emergency planning inputs for dams.','wave'],
+ ['Water resources','Hydrology & reservoir operation','Rainfall-runoff, design flood and reservoir simulation studies.','water'],
+ ['Drainage & utilities','Urban & stormwater drainage','Network design and modelling for towns, campuses and industrial estates.','pipe'],
+ ['Drainage & utilities','Highway & airport drainage','Road, runway and airfield drainage, culverts and cross-drainage design.','road'],
+ ['Drainage & utilities','Water supply networks','Distribution network modelling, transmission mains and surge analysis.','pipe'],
+ ['Drainage & utilities','Sewer & combined sewer systems','Underground sewerage and combined systems, capacity and overflow analysis.','pipe'],
+ ['Drainage & utilities','Foul drainage & wastewater design','Foul drainage, pumping stations and wastewater conveyance and analysis.','pipe'],
+ ['Infrastructure & buildings','Site grading & cut-and-fill analysis','Grading design, earthwork quantities and cut-and-fill balancing.','survey'],
+ ['Infrastructure & buildings','Plans, profiles, sections & corridors','Road and channel alignments, corridors, longitudinal profiles and cross-sections.','road'],
+ ['Infrastructure & buildings','Transportation engineering','Road geometry, pavement and junction design for highways and access roads.','road'],
+ ['Infrastructure & buildings','Geotechnical engineering','Slope stability, seepage, settlement and foundation analysis.','survey'],
+ ['Infrastructure & buildings','Structural engineering','Analysis and design of buildings, slabs, foundations and hydraulic structures.','bldg'],
+ ['Infrastructure & buildings','BIM & coordination','Revit and Navisworks models, clash detection and coordinated drawings.','bldg'],
+ ['Infrastructure & buildings','Data centre design','Civil, structural and site infrastructure design for data centre facilities.','bldg'],
+ ['Infrastructure & buildings','Building services for buildings & amenities','Water, drainage and utility services for buildings and public amenities.','bldg'],
+ ['Survey, GIS & climate','DGPS & Total Station surveying','Topographic, control and setting-out surveys with DGPS and Total Station.','survey'],
+ ['Survey, GIS & climate','Drone / UAV (RTK) photogrammetry','RTK drone mapping, orthophotos, terrain models and volume surveys.','map'],
+ ['Survey, GIS & climate','GIS asset mapping','GIS inventories and asset registers for water, drainage and municipal assets.','map'],
+ ['Survey, GIS & climate','Climate change & resilience','Climate risk assessment, adaptation planning and resilient design.','sun'],
+ ['Reports & delivery','DPR / DDR preparation','Detailed project reports and detailed design reports for funding and approval.','doc'],
+ ['Reports & delivery','Concept, schematic & detailed design','Design stages from options study to detailed design reports with drawings.','doc'],
+ ['Reports & delivery','Cost estimation & BOQ','Quantity take-off, rate analysis, cost estimates and bills of quantities.','doc'],
+ ['Reports & delivery','Design drawings & construction support','Construction drawings, site queries, supervision support and as-built reviews.','doc']
+];
+const AG=[
+ ['Livestock','Dairy farm planning','Shed layout, herd planning, fodder and milking system advisory for dairy units.','cow'],
+ ['Livestock','Goatery','Housing, breed selection, feeding and health management for goat farms.','cow'],
+ ['Livestock','Piggery','Pen design, breeding, feeding and biosecurity for pig farms.','cow'],
+ ['Livestock','Environmentally controlled (EC) poultry','Planning of climate-controlled broiler and layer houses.','cow'],
+ ['Livestock','Backyard poultry (Rhode Island Red)','Small-scale RIR and backyard poultry units for rural households.','cow'],
+ ['Livestock','Dog facility planning','Layout and management planning for kennels and breeding facilities.','cow'],
+ ['Fisheries','Fish farming','Pond design, stocking, feeding and water quality management.','fish'],
+ ['Fisheries','Biofloc shrimp & fish farming','Biofloc tank systems, aeration and management for shrimp and fish.','fish'],
+ ['Integrated farming','Integrated farm planning','Combined crop, livestock and fishery systems that share resources.','leaf'],
+ ['Integrated farming','Orchard & fruit farming','Orchard layout, variety selection and fruit crop management.','leaf'],
+ ['Integrated farming','AI-assisted precision farming','Sensor and data-led advisory on irrigation, nutrients and crop health.','cog'],
+ ['Integrated farming','Sustainable farming','Soil health, water saving and input-efficient farming practices.','leaf'],
+ ['Integrated farming','Dairy & livestock processing','Advisory on milk handling, chilling and small-scale processing units.','cog'],
+ ['Integrated farming','Waste management, biogas & composting','Manure management, biogas plants and composting systems.','leaf'],
+ ['Integrated farming','Low-carbon farm strategies','Practical plans that aim to reduce on-farm emissions and energy use.','sun']
+];
+const SW=[
+ ['Hydraulics & flood modelling',['InfoWorks ICM','HEC-RAS','TUFLOW','MIKE+','HEC-HMS','HEC-SSP','HEC-ResSim','HEC-RTS','WMS','HY-8','HYFRAN PLUS']],
+ ['Water supply, sewer & drainage',['WaterGEMS','SewerGEMS','Bentley HAMMER','InfoWorks WS Pro','EPANET','EPA SWMM','InfoDrainage','Civil 3D Storm & Sanitary Analysis','CulvertMaster','FlowMaster','Hydraulic Toolbox']],
+ ['GIS & catchment',['ArcGIS Pro','ArcHydro','QGIS','Global Mapper','SWAT+']],
+ ['Civil, road & BIM',['Autodesk Civil 3D','OpenRoads Designer','AutoCAD','Revit','Navisworks']],
+ ['Geotechnical & structural',['GeoStudio','PLAXIS','STAAD.Pro','ETABS','SAFE']],
+ ['Survey & office',['DGPS','Total Station','Drone / UAV (RTK) photogrammetry','Microsoft Office']]
+];
+const LEAD=[
+ ['Kailash Chandra Pradhan','Founder','Founder of New Kalinga Enterprises and of its associated venture, LifeCare Drug House.'],
+ ['Smruti Ranjan Pradhan','CEO','Leads Civil & Water Resources Engineering and Livestock & Integrated Agriculture Consultancy.'],
+ ['Amrita Samanta','Business & Operations Head','Leads business development and day-to-day operations.'],
+ ['Asit Kumar Adhikary','Technical Head – Civil & Water Resources Engineering','22 years of experience in flood modelling, water supply, drainage, sewer and combined drainage systems, urban drainage, flood forecasting and DAMBRK analysis. Previous organisation: Tractebel Engineering Pvt. Ltd.'],
+ ['Jitendra Baidya','Lead Manager – Sales, Marketing & Consultancy','Over 20 years of experience spanning construction management and livestock and integrated farming consultancy.']
+];
+const DES=[
+ ['Waquar Ul Islam','Hydraulic Design Engineer','3 years of experience in hydraulic design for water resources and urban infrastructure, including modelling and analysis of water supply, drainage and sewerage networks, design calculations, drawings, and support for DPR and BOQ preparation.',1],
+ ['Chinmaya Das','Hydraulic Design Engineer','3 years of experience in hydraulic design for water supply, stormwater and sewerage systems, including network modelling, hydraulic calculations, design drawings, and coordination with project teams for DPR and BOQ preparation.',1]
+];
+const PJ=[
+ ['Irrigation','Rengali Irrigation Project','Odisha, India','Canal irrigation network fed by the Rengali reservoir on the Brahmani river, bringing water to farmland in central and coastal Odisha.','irr'],
+ ['Solar','Ibri II Solar IPP — 500 MW','Oman','A 500 MW utility-scale solar photovoltaic independent power project, including site drainage and civil infrastructure.','sol'],
+ ['Irrigation','Buraimi Integrated Irrigation System','Oman','An integrated irrigation system for agricultural land, covering water conveyance, distribution and field supply.','irr'],
+ ['Water infrastructure','ZAZ Integrated Water Infrastructure','—','Integrated water infrastructure covering supply, conveyance and drainage works.','wat']
+];
+const STEPS=['Site study & survey','Modelling & analysis','Concept to detailed design','Drawings, BOQ & DPR','Construction support'];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ini=n=>n.split(' ').filter(w=>w.length>1).map(w=>w[0]).slice(0,2).join('');
+
+$('n-eng').textContent=ENG.length;$('n-ag').textContent=AG.length;
+$('n-sw').textContent=SW.reduce((a,g)=>a+g[1].length,0)-4;
+$('yr').textContent=new Date().getFullYear();
+$('steps').innerHTML=STEPS.map((s,i)=>`<div style="display:flex;align-items:center;gap:12px;margin-bottom:10px"><div style="flex:none;width:38px;height:38px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700">${i+1}</div><div style="flex:1;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600;width:${70+i*6}%">${s}</div></div>`).join('');
+
+const person=(p)=>`<div class="person${p[3]?' new':''}"><div class="av">${ini(p[0])}</div><div><h3>${p[0]}</h3><div class="role">${p[1]}</div><p>${p[2]}</p></div></div>`;
+$('lead').innerHTML=LEAD.map(person).join('');
+$('design').innerHTML=DES.map(person).join('');
+
+$('sw').innerHTML=SW.map(g=>`<div><h3>${g[0]}</h3><div class="pills">${g[1].map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
+
+// service explorers
+function explorer(key,data,cls){
+ const st={f:'All',q:''};
+ const cats=['All',...new Set(data.map(d=>d[0]))];
+ const draw=()=>{
+  $('f-'+key).innerHTML=cats.map(c=>`<button class="chip${c===st.f?' on':''}" data-c="${esc(c)}">${c}</button>`).join('');
+  const q=st.q.toLowerCase();
+  const rows=data.filter(d=>(st.f==='All'||d[0]===st.f)&&(d[1]+' '+d[2]).toLowerCase().includes(q));
+  $('g-'+key).innerHTML=rows.length?rows.map(d=>`<div class="svc ${cls}"><div class="ic">${ico(d[3])}</div><span class="cat">${d[0]}</span><h3>${d[1]}</h3><p>${d[2]}</p><a href="#contact" data-svc="${esc(d[1])}">Enquire →</a></div>`).join(''):'<div class="empty">No services match that search.</div>';
+ };
+ $('f-'+key).addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){st.f=b.dataset.c;draw()}});
+ $('q-'+key).addEventListener('input',e=>{st.q=e.target.value;draw()});
+ draw();
+ return f=>{st.f=cats.includes(f)?f:'All';st.q='';$('q-'+key).value='';draw()};
+}
+const setEng=explorer('eng',ENG,'');
+const setAg=explorer('ag',AG,'ag');
+
+// projects
+const art={
+ irr:'<rect width="400" height="200" fill="#a7d3b4"/><path d="M0 120 L400 90 V200 H0z" fill="#5fa65a"/><path d="M0 150 C120 130 260 140 400 110" stroke="#1d8fc0" stroke-width="14" fill="none"/><path d="M60 145 L40 200 M160 138 L150 200 M260 132 L270 200 M350 118 L380 200" stroke="#2aa6d6" stroke-width="4"/><rect x="290" y="40" width="70" height="40" fill="#d8dcd6"/><rect x="300" y="50" width="10" height="30" fill="#9aa39b"/><rect x="320" y="50" width="10" height="30" fill="#9aa39b"/><rect x="340" y="50" width="10" height="30" fill="#9aa39b"/><circle cx="60" cy="40" r="20" fill="#f2b632"/>',
+ sol:'<rect width="400" height="200" fill="#f4dfb0"/><circle cx="330" cy="40" r="22" fill="#f2b632"/><path d="M0 130 H400 V200 H0z" fill="#d9b77a"/>'+[0,1,2,3].map(r=>[0,1,2,3,4].map(c=>`<g transform="translate(${20+c*76+r*6} ${70+r*30})"><path d="M0 18 L14 0 H66 L52 18z" fill="#14476b"/><path d="M14 0 H66 L64 3 H12z" fill="#5d9bc6"/><path d="M33 18 v10" stroke="#555" stroke-width="2"/></g>`).join('')).join(''),
+ wat:'<rect width="400" height="200" fill="#d9f0f5"/><path d="M0 150 H400 V200 H0z" fill="#9cc7a3"/><rect x="40" y="60" width="90" height="90" rx="6" fill="#d8dcd6"/><rect x="40" y="60" width="90" height="14" fill="#f2f4f0"/><ellipse cx="270" cy="70" rx="50" ry="14" fill="#2aa6d6"/><rect x="220" y="70" width="100" height="40" fill="#1d8fc0"/><ellipse cx="270" cy="110" rx="50" ry="14" fill="#1d8fc0"/><rect x="262" y="120" width="16" height="30" fill="#9aa39b"/><path d="M130 130 H350" stroke="#555" stroke-width="8"/><path d="M130 130 H350" stroke="#9aa39b" stroke-width="4"/>'
+};
+const pcats=['All',...new Set(PJ.map(p=>p[0]))];let pf='All';
+const drawPj=()=>{
+ $('f-pj').innerHTML=pcats.map(c=>`<button class="chip${c===pf?' on':''}" data-c="${c}">${c}</button>`).join('');
+ $('pj').innerHTML=PJ.filter(p=>pf==='All'||p[0]===pf).map(p=>`<article class="pj"><svg viewBox="0 0 400 200" role="img" aria-label="${p[1]} illustration">${art[p[4]]}</svg><div><div class="meta">${p[0]}${p[2]!=='—'?' · '+p[2]:''}</div><h3>${p[1]}</h3><p>${p[3]}</p></div></article>`).join('');
+};
+$('f-pj').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){pf=b.dataset.c;drawPj()}});
+drawPj();
+
+// enquiry form
+$('e-svc').innerHTML='<option>General enquiry</option>'+[['Civil & Water Resources Engineering',ENG],['Livestock & Integrated Agriculture',AG]].map(([g,d])=>`<optgroup label="${esc(g)}">${d.map(x=>`<option>${esc(x[1])}</option>`).join('')}</optgroup>`).join('');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a)$('e-svc').value=a.dataset.svc});
+$('enq').addEventListener('submit',e=>{
+ e.preventDefault();
+ const t=`Enquiry for New Kalinga Enterprises\nName: ${$('e-name').value}\nPhone: ${$('e-phone').value}\nEmail: ${$('e-mail').value||'-'}\nService: ${$('e-svc').value}\nDetails: ${$('e-msg').value||'-'}`;
+ $('out-t').textContent=t;
+ $('wa').href='https://wa.me/918152970413?text='+encodeURIComponent(t);
+ $('out').classList.add('on');
+});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('out-t').textContent);$('cp').textContent='Copied'}catch(_){$('cp').textContent='Select the text above to copy'}});
+
+// nav: dropdowns + routing
+const hdr=$('hdr');
+document.querySelectorAll('nav li>button.top').forEach(b=>b.addEventListener('click',e=>{
+ const li=b.parentElement,was=li.classList.contains('open');
+ document.querySelectorAll('nav li.open').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false')});
+ if(!was){li.classList.add('open');b.setAttribute('aria-expanded','true')}
+ e.stopPropagation();
+}));
+document.addEventListener('click',e=>{if(!e.target.closest('nav'))document.querySelectorAll('nav li.open').forEach(x=>x.classList.remove('open'))});
+$('burger').addEventListener('click',()=>{const on=hdr.classList.toggle('show');$('burger').setAttribute('aria-expanded',on)});
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{
+ hdr.classList.remove('show');document.querySelectorAll('nav li.open').forEach(x=>x.classList.remove('open'));
+ const f=a.dataset.f;const h=a.getAttribute('href');
+ if(h==='#engineering')setEng(f||'All');if(h==='#agriculture')setAg(f||'All');
+ if(location.hash===h)route();
+}));
+const pages=['home','about','team','engineering','agriculture','software','projects','lifecare','contact'];
+function route(){
+ const h=location.hash.slice(1);const p=pages.includes(h)?h:'home';
+ document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='p-'+p));
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#enq input,#enq textarea,#enq select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
